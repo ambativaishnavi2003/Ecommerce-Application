@@ -11,7 +11,7 @@ public class DbConnection {
 			 // Load MySQL JDBC driver
 			Class.forName("com.mysql.cj.jdbc.Driver");
 			 // Establish connection
-			con = DriverManager.getConnection("jdbc:mysql://localhost:3306/ecommerce","root","Vaish@0923");
+			con = DriverManager.getConnection("jdbc:mysql://localhost:3306/e-commerce","root","tiger");
 		} 
 		catch (ClassNotFoundException e) {
 			
